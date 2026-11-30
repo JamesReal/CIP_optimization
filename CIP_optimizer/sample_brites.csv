@@ -1,0 +1,11 @@
+brite_id,capacity_bbl,current_product,empty_hour,fills_since_clean
+BT-1,100,Dry-hopped beer,30,1
+BT-2,100,Non-dry-hopped beer,14,1
+BT-3,120,Hard seltzer,10,3
+BT-4,120,Hard seltzer,6,1
+BT-5,60,Soda,20,1
+BT-6,100,Lager,40,1
+BT-7,100,Dry-hopped beer,52,1
+BT-8,80,Soda,66,1
+BT-9,120,Non-dry-hopped beer,78,1
+BT-10,100,Lager,100,1

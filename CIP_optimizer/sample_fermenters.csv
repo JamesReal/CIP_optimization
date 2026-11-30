@@ -1,0 +1,11 @@
+fermenter_id,product,volume_bbl,ready_hour,centrifuge_hours,priority
+FV-1,Dry-hopped beer,90,4,6,1
+FV-2,Non-dry-hopped beer,95,10,5,2
+FV-3,Hard seltzer,110,12,4,1
+FV-4,Hard seltzer,115,26,4,3
+FV-5,Soda,55,8,3,2
+FV-6,Lager,100,36,6,2
+FV-7,Dry-hopped beer,95,48,6,1
+FV-8,Soda,70,60,3,3
+FV-9,Non-dry-hopped beer,110,72,5,2
+FV-10,Lager,95,96,6,3
