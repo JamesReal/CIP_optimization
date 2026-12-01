@@ -130,7 +130,7 @@ def to_csv_bytes(df):
 # ----------------------------------------------------------------------------
 # Sidebar
 # ----------------------------------------------------------------------------
-st.title("🍺 Chemical & CIP Time Optimizer")
+st.title("Chemical & CIP Time Optimizer")
 st.caption("Decides which fermenter batch goes into which brite tank so that cleaning (CIP) time and "
            "chemical use are minimized, while respecting tank capacity, batch priority and centrifuge time.")
 
